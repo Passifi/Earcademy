@@ -4,16 +4,13 @@ export const IntervalNames = [
   "major seventh", "octave"
 ]
 
-
 interface IntervalSelectionProps {
-
   clickButton: (e: number) => void
 }
 
 export default function IntervalSelectionMatrix(props: IntervalSelectionProps) {
   const rows = [
     IntervalNames.slice(0, 4).map((el, index) => ({ title: el, value: index })),
-
     IntervalNames.slice(4, 8).map((el, index) => ({ title: el, value: index + 4 })),
     IntervalNames.slice(8, 13).map((el, index) => ({ title: el, value: index + 8 })),
   ]

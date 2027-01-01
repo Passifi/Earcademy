@@ -4,7 +4,7 @@ export default function PluckSynthSetup() {
 
   const synth = new Tone.PluckSynth().toDestination();
   synth.now()
-  // Tone.start()
+  // Tone.start()
   function playNote() {
     synth.triggerAttackRelease("C4", "8n");
   }

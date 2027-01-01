@@ -1,7 +1,9 @@
 export class RandomGenerator {
 
   static randomValueFromSet(values: any[]) {
-    var valueIndex = Math.floor(Math.random() * values.length);
+    console.log(`Values length: ${values.length}`)
+    var valueIndex = Math.round(Math.random() * (values.length-1));
+    console.log(`Returning : ${valueIndex}`)
     return values[valueIndex];
   }
 
